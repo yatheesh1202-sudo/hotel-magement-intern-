@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Management System",
+  "description": "A comprehensive full-stack Hotel Management System including room booking, check-in/out services, billing, and administrative dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
